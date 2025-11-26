@@ -1,0 +1,5 @@
+body { background: linear-gradient(180deg,#021029,#00111a); }
+.card { border-radius: 12px; }
+#today-media img { max-width: 100%; border-radius: 8px; }
+.thumb-img { width:100%; height:120px; object-fit:cover; border-radius:6px; }
+.gallery-item { cursor: pointer; }
